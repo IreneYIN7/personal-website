@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Irene Yin — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a class="logo" href="#hero">IY</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#resume" class="mobile-link">Resume</a>
+    <a href="#portfolio" class="mobile-link">Portfolio</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting">Hi there, I'm</p>
+      <h1 class="hero-name">Irene Yin</h1>
+      <p class="hero-title" id="typedTitle"></p>
+      <p class="hero-sub">I build things that are beautiful, functional, and meaningful.</p>
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <div class="about-image-placeholder">
+            <!-- Replace with your photo: <img src="assets/photo.jpg" alt="Irene Yin" /> -->
+            <div class="initials-avatar">IY</div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="about-lead">
+            I'm a passionate developer and creative thinker who loves turning ideas into reality through elegant code and design.
+          </p>
+          <p>
+            With a strong foundation in software engineering and an eye for detail, I craft digital experiences that balance form and function. I'm always learning, always building, and always excited about what comes next.
+          </p>
+          <div class="about-tags">
+            <span class="tag">Problem Solver</span>
+            <span class="tag">Creative Thinker</span>
+            <span class="tag">Lifelong Learner</span>
+            <span class="tag">Team Player</span>
+          </div>
+          <a href="assets/resume.pdf" class="btn btn-primary" target="_blank">Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume -->
+  <section id="resume">
+    <div class="container">
+      <h2 class="section-title">Resume</h2>
+      <div class="resume-grid">
+
+        <!-- Experience -->
+        <div class="resume-col">
+          <h3 class="resume-col-title"><span class="icon">💼</span> Experience</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4>Your Current Role</h4>
+                <p class="timeline-meta">Company Name · 2023 – Present</p>
+                <p>Describe your key responsibilities and achievements here. What did you build? What impact did you make?</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4>Previous Role</h4>
+                <p class="timeline-meta">Company Name · 2021 – 2023</p>
+                <p>Describe what you did here — features shipped, teams led, challenges solved.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4>Earlier Role</h4>
+                <p class="timeline-meta">Company Name · 2019 – 2021</p>
+                <p>Your contributions and growth in this role.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="resume-col">
+          <h3 class="resume-col-title"><span class="icon">🎓</span> Education</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <h4>Your Degree</h4>
+                <p class="timeline-meta">University Name · Graduation Year</p>
+                <p>Major, any honors, relevant coursework or activities.</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="resume-col-title mt-40"><span class="icon">⚡</span> Skills</h3>
+          <div class="skills-grid">
+            <div class="skill-category">
+              <h5>Languages</h5>
+              <div class="skill-tags">
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">TypeScript</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Java</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h5>Frontend</h5>
+              <div class="skill-tags">
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">HTML/CSS</span>
+                <span class="skill-tag">Vue</span>
+              </div>
+            </div>
+            <div class="skill-category">
+              <h5>Backend & Tools</h5>
+              <div class="skill-tags">
+                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">Git</span>
+                <span class="skill-tag">Docker</span>
+                <span class="skill-tag">SQL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio">
+    <div class="container">
+      <h2 class="section-title">Portfolio</h2>
+      <p class="section-sub">A selection of projects I've built and things I'm proud of.</p>
+      <div class="portfolio-grid">
+
+        <div class="project-card">
+          <div class="project-image" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+            <div class="project-overlay">
+              <a href="#" class="project-link">View Project →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h4>Project One</h4>
+            <p>Short description of what this project does and the problem it solves.</p>
+            <div class="project-tags">
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+            <div class="project-overlay">
+              <a href="#" class="project-link">View Project →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h4>Project Two</h4>
+            <p>Short description of what this project does and the problem it solves.</p>
+            <div class="project-tags">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">FastAPI</span>
+              <span class="skill-tag">ML</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+            <div class="project-overlay">
+              <a href="#" class="project-link">View Project →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h4>Project Three</h4>
+            <p>Short description of what this project does and the problem it solves.</p>
+            <div class="project-tags">
+              <span class="skill-tag">TypeScript</span>
+              <span class="skill-tag">Docker</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+            <div class="project-overlay">
+              <a href="#" class="project-link">View Project →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h4>Project Four</h4>
+            <p>Short description of what this project does and the problem it solves.</p>
+            <div class="project-tags">
+              <span class="skill-tag">Vue</span>
+              <span class="skill-tag">Firebase</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image" style="background: linear-gradient(135deg, #fa709a, #fee140);">
+            <div class="project-overlay">
+              <a href="#" class="project-link">View Project →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h4>Project Five</h4>
+            <p>Short description of what this project does and the problem it solves.</p>
+            <div class="project-tags">
+              <span class="skill-tag">React Native</span>
+              <span class="skill-tag">Expo</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);">
+            <div class="project-overlay">
+              <a href="#" class="project-link">View Project →</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h4>Project Six</h4>
+            <p>Short description of what this project does and the problem it solves.</p>
+            <div class="project-tags">
+              <span class="skill-tag">Next.js</span>
+              <span class="skill-tag">Tailwind</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="section-sub">Whether you have a project in mind, a question, or just want to say hello — my inbox is open.</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="contact-icon">📧</span>
+            <a href="mailto:ireneyindev7@gmail.com">ireneyindev7@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">🐙</span>
+            <a href="https://github.com/" target="_blank">GitHub</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">💼</span>
+            <a href="https://linkedin.com/in/" target="_blank">LinkedIn</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-group">
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Designed & Built by Irene Yin · <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
