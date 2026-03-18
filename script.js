@@ -22,10 +22,10 @@ document.querySelectorAll('.mobile-link').forEach(link => {
 
 // --- Typed title effect ---
 const titles = [
-  'Software Engineer',
-  'Creative Developer',
-  'Problem Solver',
-  'UI/UX Enthusiast',
+  'Machine Learning Engineer',
+  'AI Enthusiast',
+  'Deep Learning Explorer',
+  'Building Intelligent Systems',
 ];
 
 let titleIndex = 0;
